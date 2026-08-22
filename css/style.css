@@ -1,0 +1,410 @@
+
+:root{
+     --color-primary:#333942;
+     --color-text: #333942;
+     --color-muted: #8F9CA3;
+      --color-bg-light: #F1F3F5;
+}
+body{
+     font-family: Open Sans, Roboto, Helvetica, sans-serif;
+     color: #333942;
+}
+/*destkop*/
+main{
+     display:flex;
+}
+header,footer{
+     display: flex;
+     align-items: center;
+     width: 100%;
+     min-height: 100px;
+}
+.navbar{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-wrap: nowrap;
+     padding: 0 2rem 0 3rem;
+     gap: 2rem;
+     width: 100%;
+     height: 100%;
+    
+}
+.menu{
+     display: flex;
+     justify-content: space-around;
+     width: 100%;
+     list-style: none;
+     margin: 0 ;
+     padding: 0;
+}
+
+li{
+     align-items: center;
+}
+a{
+     text-decoration: none;
+     color:#333942 ;
+}
+
+.burger{
+     display: none;
+}
+.name-apply{
+     text-align: center;
+     color: white;
+     background: #333942;
+     padding: 0.5rem 2rem;
+}
+main{
+     display: flex;
+     gap: 1rem;
+     padding: 2rem 1rem;
+     align-items: center;
+     background: #F1F3F5;
+}
+.headline{
+     text-align: center;
+     height: 100%;
+}
+h1{
+     font-weight: lighter;
+}
+.headline-image{
+     height: 300px;
+     width: 60%;
+}
+.image-logo{
+     height: 6rem;
+     width: 13.75rem;
+}
+.email-text{
+     padding-top: 1rem;
+}
+.headline-text
+{
+     padding: 0;
+     font-size: 1.25rem;
+}
+
+.application-email{
+     display: flex;
+     justify-content: space-between;
+     width: 100%;
+     margin: 0 1rem;
+
+}
+.email-input{
+     padding: 0.75rem;
+     width: 60%;
+     border-radius: 4px;
+     border: 1px solid #8F9CA3;
+     color: gray;
+}
+.submit{
+     border-radius: 4px;
+     border: 1px solid #8F9CA3;
+     color: white;
+     width: 30%;
+     padding: 0.75rem 1rem;
+     background: #B8C5CF;
+}
+.second-section{
+     display: block;
+     padding: 1rem;
+     width: 80%;
+     margin: 2rem auto;
+     
+}
+.subtitle{
+     text-align: center;
+}
+.container{
+     display: flex;
+     justify-content: space-between;
+     width: 100%;
+     margin: 1rem auto;
+     gap: 2rem;
+}
+.paragraph::before {
+     content: "";
+     display: block;
+     width: 60%;
+     border-top: 4px solid pink;
+     padding-top: 1rem; 
+}
+.highlight{
+     font-weight: bolder;
+}
+.caption-text{
+     text-align: center;
+     font-style: italic;
+     color: #8F9CA3;
+     line-height: 1.5rem;
+}
+.third-section{
+     background-color: #F1F3F5;
+     padding: 2rem;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.history{
+     width: 60%;
+     margin: 0 auto;
+}
+.images{
+     width: 40%;
+     padding-right: 1rem;
+}
+.figures{
+     width: 294px;
+     max-width: 100%;
+     height: auto;
+     display: block;
+     padding-bottom:0.5rem ;
+}
+.history-text{
+     text-align: left;
+     color: #333942;
+     line-height: 1.5rem;
+}
+
+.founder{
+     display: flex;
+     align-items: flex-start;
+     gap: 2rem;
+     padding: 1rem 2rem;
+     box-shadow: 1px 1px 5px rgb(233, 229, 229);
+}
+.founder img{
+     width: auto;
+     flex-shrink: 0;
+}
+.founder figcaption{
+     font-weight: bolder;
+}
+.founder div{
+     flex: 1;
+}
+.founder p{
+      line-height: 1.5rem;
+}
+
+.card{
+     display: block;
+     width: 100%;
+     height: auto;
+     padding: 1rem 1rem 2rem 1rem;
+}
+h3{
+     font-weight: lighter;
+     color: #6e7175;
+}
+.card img{
+     width: 40%;
+}
+.card p{
+     margin: 0;
+     padding: 0;
+}
+footer{
+     display: block;
+     width: 100%;
+     margin: 0 auto;
+}
+.newsletter{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: #B8C5CF;
+}
+.newsletter h2{
+     padding: 0 2rem;
+      color: white;
+}
+.email{
+     width: 50%;
+     margin: 0 auto;
+}
+.email .submit{
+     background: #8F9CA3;
+}
+.social{
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     margin: 1rem 0;
+}
+.items span{
+     padding: 0 1rem;
+}
+footer {
+     background:#8F9CA3 ;
+     color: white;
+}
+footer .navbar{
+     width: 90%;
+     margin: 0 auto;
+     justify-content: center;
+     border-top: 2px solid white ;
+     padding: 2rem 0;
+}
+.sub-menu{
+     padding: 0;
+}
+.sub-list {
+     display: flex;
+     width: 100%;
+     list-style: none;
+     color: #B8C5CF;
+}
+footer .name-list{
+     color: white;
+}
+
+@media (max-width: 800px){
+   
+     .menu{
+          justify-content: space-between;
+          padding: 0;
+     }
+     
+     a{
+          color: green;
+     }
+     .name-apply{
+          flex: 1;
+     }
+     main{
+          align-items: center;
+          flex-direction: column;
+          height: 100%;
+     }
+     .application-email{
+          align-items: center;
+          gap: 1rem;
+          flex-direction: column;
+          height: 100%;
+     }
+     .third-section{
+          display: block;
+          width: 100%;
+          padding: 2rem 0;
+     }
+     .history{
+          width: 90%;
+          margin: 0 auto;
+          padding:  0 1rem;
+     }
+     .history-text{
+          width: 100%;
+          margin: 0 ;
+          padding: 0;
+          text-align: justify;
+     }
+     .images{
+          display: flex;
+          justify-content: center;
+          width: 100%;
+          flex-direction: row;
+          align-items: center;
+     }
+     .founder{
+          text-align: center;
+          display: block;
+          justify-content: center;
+     }
+     .founder figcaption{
+          font-weight: bolder;
+     }
+     .founder p{
+          text-align: justify;
+          line-height: 1.5rem;
+     }
+     .container{
+          display: block;
+          justify-content: center;
+          width: 90%;
+          margin: 0 auto;
+      }
+     .card{
+          justify-content: center;
+          width: auto;
+     }
+     .history-text{
+          text-align: justify;
+     }
+     
+     
+}
+@media (max-width: 700px)
+{
+     .images{
+          display: flex;
+          width: 100%;
+          flex-direction: column;
+          align-items: center;
+     }
+     .newsletter{
+          display: block;
+          text-align: center;
+          padding: 0.5rem;  
+     }
+     .email{
+          width: 90%;
+          margin: 0 auto;
+          padding: 0.5rem;
+     }
+     .items{
+          display: flex;
+          justify-content: center;
+          padding: 1rem;
+     }
+     .social{
+          display: flex;
+          justify-content: center;
+          margin: 0;
+     }
+     .social span{
+          margin: 0;
+     }
+     .copyright{
+          text-align: center;
+          align-content: center;
+          margin: 0;
+          padding: 0;
+     }
+       
+}
+@media (max-width: 610px)
+{
+     .header-menu{
+          display: none;
+     }
+     .burger{
+          display: block;
+     }
+     footer .menu{
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+     }
+
+     .social{
+          display: block;
+          text-align: end;
+     }
+     .social span{
+          flex-direction: column;
+     }
+     .images{
+          display: flex;
+          width: 100%;
+          flex-direction: column;
+          align-items: center;
+     }
+    
+    
+    
+}
